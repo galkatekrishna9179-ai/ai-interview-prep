@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-interview-prep
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && cd ../frontend && npm install && npm run build
+    startCommand: node index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
